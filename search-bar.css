@@ -1,0 +1,55 @@
+.search-bar {
+    width: 700px;
+    height: 100px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 0 15px;
+    box-sizing: border-box;
+    font-size: 16px;
+    outline: none;
+    position: absolute;
+    background-color: lightblue;
+    top: 40%;
+    left: 20%;
+
+}
+.search-bar input {
+    width: 550px;
+    height: 100%;
+    padding: 0 50px 0 55px;
+    border: none;
+    background-color: lightblue;
+}
+.search-bar select {
+    position: absolute;
+    top: 2px;
+    left: 3%;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+#search-button {
+    position: absolute;
+    top: 25px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    right: 90%;
+}
+#back-button {
+    position: absolute;
+    top: 25px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    right: 15%;
+}
+#hot-keywords-button {
+    position: absolute;
+    top: 25px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    left: 85%;
+}
+

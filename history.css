@@ -1,0 +1,18 @@
+.history {
+    position: absolute;
+    margin-top: 750px;
+    margin-left: -200px;
+    width: 500px;
+}
+.history-item {
+    border: 1px solid #ccc;
+    background-color: #fff;
+    padding: 0 5px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-right: 20px;
+    width: 10px;
+    white-space: pre-wrap;
+
+
+}

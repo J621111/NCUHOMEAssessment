@@ -1,0 +1,9 @@
+body {
+    background-image: url("https://bing.img.run/1920x1080.php");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
